@@ -1,0 +1,9 @@
+item_1=50
+item_2=100
+item_3=200
+total_cost=350
+budget=420
+print("total_cost")
+print("total_cost<budget")
+diffrence=420-350
+print("diffrence")
